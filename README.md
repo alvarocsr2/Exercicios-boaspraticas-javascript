@@ -10,7 +10,7 @@ Os exercícios seguem uma progressão simples e prática, focando em **entrada d
 
 ---
 
-## 🚀 Considerações Finais
+## 🚀 Considerações 
 
 Este repositório é ideal para quem está dando os primeiros passos em JavaScript e deseja praticar lógica de programação de forma objetiva.
 
